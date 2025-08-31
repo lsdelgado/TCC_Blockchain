@@ -1,0 +1,120 @@
+Id,idade,escolaridade,avaliacao_seguranca,confianca_apuracao,conf_transparencia,principal_aspecto,conhece_blockchain,nivel_conhecimento,entende_transacao,melhoria_blockchain,usaria_blockchain,brasil_preparado,aumento_conf_blockchain
+1,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio com ressalvas,Sim,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não sei dizer,Sim
+2,Entre 25 e 34 anos,Pós-graduação completa,Muito seguras,Confio totalmente,Parcialmente,Transparência na apuração,Sim,Intermediário,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não sei dizer,Sim
+3,Entre 35 e 44 anos,Pós-graduação completa,Seguras,Confio totalmente,Parcialmente,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Sim,Sim
+4,Entre 25 e 34 anos,Pós-graduação incompleta,Seguras,Confio com ressalvas,Não ,Imutabilidade dos votos,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não,Sim
+5,Entre 18 e 24 anos,Pós-graduação incompleta,Pouco seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Sim,Sim
+6,Entre 18 e 24 anos,Pós-graduação incompleta,Inseguras,Não confio,Não ,Imutabilidade dos votos,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Sim,Sim
+7,Entre 25 e 34 anos,Pós-graduação incompleta,Seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não,Não sei dizer
+8,Entre 25 e 34 anos,Pós-graduação completa,Muito seguras,Confio totalmente,Parcialmente,Imutabilidade dos votos,Sim,Básico ,"Sim, eu compreendo o processo",Sim,Sim,Sim,Sim
+9,Entre 25 e 34 anos,Pós-graduação incompleta,Pouco seguras,Não confio,Parcialmente,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não sei dizer,Sim
+10,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio totalmente,Parcialmente,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não,Não sei dizer
+11,Entre 45 e 54 anos ,Pós-graduação completa,Pouco seguras,Confio com ressalvas,Parcialmente,Anonimato,Sim,Básico ,"Sim, eu compreendo o processo",Sim,Sim,Sim,Sim
+12,Entre 25 e 34 anos,Pós-graduação incompleta,Muito seguras,Confio totalmente,Parcialmente,Transparência na apuração,Sim,Básico ,"Sim, eu compreendo o processo",Não sei dizer ,Não sei dizer ,Não,Não 
+13,Entre 18 e 24 anos,Pós-graduação incompleta,Seguras,Confio totalmente,Sim,Anonimato,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não,Sim
+14,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Sim,Não sei nada a respeito,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não,Não sei dizer
+15,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Sim,Básico ,Não sei como ocorre ,Sim,Sim,Sim,Sim
+16,Entre 35 e 44 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Anonimato,Não ,Não sei nada a respeito,Não sei como ocorre ,Sim,Sim,Sim,Sim
+17,Entre 25 e 34 anos,Ensino Superior incompleto ,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+18,Entre 35 e 44 anos,Ensino Superior completo,Seguras,Confio com ressalvas,Parcialmente,Anonimato,Sim,Avançado ,"Sim, eu compreendo o processo",Sim,Sim,Sim,Sim
+19,Entre 25 e 34 anos,Pós-graduação incompleta,Pouco seguras,Confio com ressalvas,Parcialmente,Imutabilidade dos votos,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não,Sim
+20,Entre 25 e 34 anos,Pós-graduação incompleta,Seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Sim,Intermediário,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não,Não sei dizer
+21,Entre 35 e 44 anos,Ensino Superior completo,Seguras,Confio totalmente,Parcialmente,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não,Não 
+22,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio com ressalvas,Sim,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não sei dizer,Sim
+23,Entre 35 e 44 anos,Ensino Superior completo,Seguras,Confio com ressalvas,Sim,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Não sei dizer ,Não,Sim
+24,Entre 25 e 34 anos,Ensino Superior completo,Pouco seguras,Confio com ressalvas,Parcialmente,Imutabilidade dos votos,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não,Sim
+25,Entre 18 e 24 anos,Ensino Superior completo,Pouco seguras,Confio com ressalvas,Parcialmente,Anonimato,Sim,Intermediário,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+26,Entre 25 e 34 anos,Pós-graduação incompleta,Seguras,Confio totalmente,Sim,Imutabilidade dos votos,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Sim,Sim
+27,Entre 25 e 34 anos,Pós-graduação completa,Seguras,Confio com ressalvas,Sim,Imutabilidade dos votos,Sim,Básico ,"Sim, eu compreendo o processo",Sim,Sim,Não,Não sei dizer
+28,Entre 18 e 24 anos,Ensino Superior completo,Seguras,Confio com ressalvas,Parcialmente,Imutabilidade dos votos,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+29,Entre 18 e 24 anos,Ensino Superior incompleto ,Seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+30,Entre 25 e 34 anos,Ensino Superior incompleto ,Seguras,Confio com ressalvas,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+31,Entre 25 e 34 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Parcialmente,Imutabilidade dos votos,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+32,Entre 25 e 34 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Intermediário,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não ,Não,Não 
+33,Entre 25 e 34 anos,Pós-graduação completa,Seguras,Confio com ressalvas,Sim,Imutabilidade dos votos,Sim,Básico ,Não sei como ocorre ,Sim,Sim,Não sei dizer,Sim
+34,Entre 25 e 34 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+35,Entre 18 e 24 anos,Ensino Superior incompleto ,Pouco seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+36,Entre 18 e 24 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+37,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio totalmente,Parcialmente,Transparência na apuração,Sim,Básico ,"Sim, eu compreendo o processo",Não sei dizer ,Sim,Não,Não 
+38,Entre 25 e 34 anos,Ensino Superior completo,Inseguras,Não confio,Não ,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não,Sim
+39,Entre 25 e 34 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Anonimato,Sim,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+40,Entre 25 e 34 anos,Pós-graduação incompleta,Seguras,Confio com ressalvas,Sim,Imutabilidade dos votos,Sim,Intermediário,"Sim, eu compreendo o processo",Sim,Sim,Não,Não sei dizer
+41,Entre 25 e 34 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Imutabilidade dos votos,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Não ,Não ,Não,Não 
+42,Entre 25 e 34 anos,Ensino Médio completo,Pouco seguras,Confio com ressalvas,Não ,Anonimato,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Sim,Não sei dizer,Não sei dizer
+43,Entre 18 e 24 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Não sei nada a respeito,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não sei dizer,Não 
+44,Entre 45 e 54 anos ,Pós-graduação completa,Seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não sei dizer,Sim
+45,Entre 35 e 44 anos,Ensino Médio completo,Inseguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+46,Entre 25 e 34 anos,Ensino Superior incompleto ,Pouco seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+47,Entre 25 e 34 anos,Ensino Superior incompleto ,Muito seguras,Confio totalmente,Sim,Anonimato,Sim,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não 
+48,Entre 25 e 34 anos,Ensino Superior incompleto ,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Sim,Não sei dizer,Não sei dizer
+49,Entre 18 e 24 anos,Ensino Médio completo,Seguras,Confio com ressalvas,Parcialmente,Anonimato,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+50,Entre 18 e 24 anos,Ensino Superior incompleto ,Seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+51,Entre 25 e 34 anos,Ensino Superior incompleto ,Pouco seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Sim,Básico ,Não sei como ocorre ,Não sei dizer ,Não ,Não,Não 
+52,Entre 25 e 34 anos,Ensino Superior completo,Pouco seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Sim,Intermediário,"Sim, eu compreendo o processo",Sim,Sim,Não sei dizer,Sim
+53,Entre 18 e 24 anos,Pós-graduação incompleta,Seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Sim,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Sim,Sim
+54,Entre 25 e 34 anos,Ensino Médio completo,Muito seguras,Confio com ressalvas,Sim,Transparência na apuração,Sim,Não sei nada a respeito,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Sim,Sim,Sim
+55,Entre 25 e 34 anos,Ensino Superior incompleto ,Seguras,Confio com ressalvas,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+56,Entre 35 e 44 anos,Pós-graduação completa,Inseguras,Não confio,Não ,Transparência na apuração,Sim,Intermediário,"Sim, eu compreendo o processo",Não sei dizer ,Não sei dizer ,Não,Não 
+57,Entre 35 e 44 anos,Ensino Superior incompleto ,Seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Não sei nada a respeito,"Já ouvi falar, mas não sei explicar",Não ,Não ,Não sei dizer,Não 
+58,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Sim,Avançado ,"Sim, eu compreendo o processo",Sim,Sim,Sim,Sim
+59,Entre 25 e 34 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Anonimato,Sim,Básico ,"Sim, eu compreendo o processo",Não sei dizer ,Sim,Não,Não 
+60,Entre 18 e 24 anos,Ensino Superior completo,Pouco seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+61,Entre 35 e 44 anos,Pós-graduação completa,Pouco seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+62,Entre 45 e 54 anos ,Pós-graduação completa,Seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Sim,Sim,Não,Sim
+63,Entre 45 e 54 anos ,Pós-graduação completa,Inseguras,Não confio,Não ,Imutabilidade dos votos,Sim,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+64,Entre 45 e 54 anos ,Pós-graduação completa,Inseguras,Não confio,Não ,Transparência na apuração,Sim,Intermediário,"Sim, eu compreendo o processo",Sim,Sim,Sim,Sim
+65,Maior que 65 anos,Pós-graduação completa,Inseguras,Não confio,Não ,Transparência na apuração,Sim,Intermediário,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não,Não sei dizer
+66,Entre 25 e 34 anos,Pós-graduação completa,Seguras,Confio totalmente,Sim,Anonimato,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+67,Entre 35 e 44 anos,Ensino Superior completo,Pouco seguras,Confio com ressalvas,Parcialmente,Imutabilidade dos votos,Não ,Básico ,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+68,Entre 35 e 44 anos,Pós-graduação completa,Seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não ,Não ,Não,Não 
+69,Entre 25 e 34 anos,Pós-graduação completa,Seguras,Confio totalmente,Parcialmente,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+70,Entre 35 e 44 anos,Pós-graduação completa,Seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Sim,Não sei dizer ,Não sei dizer,Não sei dizer
+71,Entre 35 e 44 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+72,Entre 35 e 44 anos,Pós-graduação completa,Inseguras,Não confio,Não ,Transparência na apuração,Sim,Não sei nada a respeito,"Já ouvi falar, mas não sei explicar",Sim,Não sei dizer ,Sim,Não sei dizer
+73,Entre 18 e 24 anos,Pós-graduação incompleta,Seguras,Confio com ressalvas,Parcialmente,Imutabilidade dos votos,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+74,Entre 45 e 54 anos ,Pós-graduação completa,Muito seguras,Confio totalmente,Sim,Anonimato,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Sim,Não sei dizer
+75,Entre 45 e 54 anos ,Pós-graduação completa,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Sim,Sim,Sim,Sim
+76,Entre 55 e 64 anos,Pós-graduação completa,Seguras,Confio com ressalvas,Sim,Transparência na apuração,Sim,Básico ,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+77,Entre 35 e 44 anos,Pós-graduação completa,Muito seguras,Confio totalmente,Sim,Anonimato,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+78,Entre 35 e 44 anos,Pós-graduação completa,Pouco seguras,Não confio,Parcialmente,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+79,Entre 55 e 64 anos,Pós-graduação completa,Seguras,Confio com ressalvas,Parcialmente,Imutabilidade dos votos,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+80,Entre 35 e 44 anos,Ensino Superior completo,Pouco seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Não ,Não sei nada a respeito,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+81,Entre 25 e 34 anos,Ensino Superior incompleto ,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+82,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio totalmente,Sim,Anonimato,Sim,Básico ,"Sim, eu compreendo o processo",Não sei dizer ,Não sei dizer ,Não,Não sei dizer
+83,Entre 45 e 54 anos ,Pós-graduação completa,Inseguras,Não confio,Não ,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+84,Entre 55 e 64 anos,Pós-graduação completa,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+85,Entre 45 e 54 anos ,Pós-graduação completa,Inseguras,Não confio,Não ,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+86,Entre 45 e 54 anos ,Pós-graduação completa,Pouco seguras,Confio com ressalvas,Não ,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+87,Entre 35 e 44 anos,Pós-graduação completa,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+88,Entre 55 e 64 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não sei dizer,Sim
+89,Entre 35 e 44 anos,Pós-graduação incompleta,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Intermediário,"Sim, eu compreendo o processo",Sim,Sim,Sim,Não 
+90,Entre 35 e 44 anos,Pós-graduação completa,Seguras,Confio com ressalvas,Sim,Transparência na apuração,Sim,Intermediário,"Sim, eu compreendo o processo",Sim,Sim,Sim,Sim
+91,Entre 18 e 24 anos,Pós-graduação incompleta,Seguras,Confio totalmente,Sim,Anonimato,Sim,Intermediário,"Sim, eu compreendo o processo",Sim,Sim,Não,Não sei dizer
+92,Entre 35 e 44 anos,Pós-graduação completa,Seguras,Confio totalmente,Sim,Imutabilidade dos votos,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+93,Entre 55 e 64 anos,Pós-graduação completa,Seguras,Confio com ressalvas,Sim,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Sim,Sim
+94,Entre 25 e 34 anos,Ensino Superior incompleto ,Muito seguras,Confio totalmente,Sim,Anonimato,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Não ,Sim,Sim,Não 
+95,Entre 45 e 54 anos ,Pós-graduação completa,Seguras,Confio com ressalvas,Sim,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Sim,Sim
+96,Maior que 65 anos,Ensino Médio completo,Pouco seguras,Não confio,Parcialmente,Transparência na apuração,Sim,Básico ,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não,Não sei dizer
+97,Entre 35 e 44 anos,Pós-graduação completa,Pouco seguras,Não confio,Parcialmente,Anonimato,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+98,Entre 45 e 54 anos ,Pós-graduação completa,Seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Sim,Avançado ,"Sim, eu compreendo o processo",Sim,Sim,Sim,Sim
+99,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio totalmente,Parcialmente,Imutabilidade dos votos,Sim,Avançado ,"Sim, eu compreendo o processo",Sim,Sim,Não,Sim
+100,Maior que 65 anos,Pós-graduação completa,Seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Não sei dizer ,Não sei dizer,Sim
+101,Entre 25 e 34 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Anonimato,Sim,Básico ,"Sim, eu compreendo o processo",Não ,Não ,Não,Não 
+102,Entre 25 e 34 anos,Pós-graduação completa,Seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+103,Maior que 65 anos,Pós-graduação completa,Muito seguras,Confio totalmente,Sim,Imutabilidade dos votos,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+104,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Avançado ,"Sim, eu compreendo o processo",Sim,Sim,Sim,Sim
+105,Entre 18 e 24 anos,Ensino Médio completo,Muito seguras,Confio totalmente,Sim,Anonimato,Sim,Básico ,"Sim, eu compreendo o processo",Sim,Sim,Sim,Sim
+106,Entre 25 e 34 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Intermediário,"Já ouvi falar, mas não sei explicar",Não ,Não ,Não,Não 
+107,Entre 25 e 34 anos,Pós-graduação incompleta,Seguras,Confio com ressalvas,Sim,Anonimato,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não sei dizer,Sim
+108,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio com ressalvas,Sim,Imutabilidade dos votos,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+109,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio com ressalvas,Parcialmente,Imutabilidade dos votos,Não ,Não sei nada a respeito,"Já ouvi falar, mas não sei explicar",Sim,Sim,Não,Não sei dizer
+110,Entre 25 e 34 anos,Pós-graduação completa,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Sim,Não ,Não,Não sei dizer
+111,Entre 25 e 34 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Avançado ,"Sim, eu compreendo o processo",Sim,Sim,Não,Sim
+112,Entre 35 e 44 anos,Pós-graduação completa,Pouco seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+113,Entre 25 e 34 anos,Ensino Superior completo,Muito seguras,Confio totalmente,Sim,Anonimato,Sim,Básico ,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não,Não sei dizer
+114,Entre 25 e 34 anos,Pós-graduação completa,Seguras,Confio totalmente,Sim,Transparência na apuração,Sim,Intermediário,"Já ouvi falar, mas não sei explicar",Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+115,Entre 25 e 34 anos,Pós-graduação completa,Pouco seguras,Confio com ressalvas,Parcialmente,Transparência na apuração,Sim,Básico ,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+116,Entre 25 e 34 anos,Ensino Superior completo,Seguras,Confio com ressalvas,Sim,Anonimato,Não ,Não sei nada a respeito,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+117,Entre 25 e 34 anos,Ensino Superior completo,Pouco seguras,Confio totalmente,Parcialmente,Transparência na apuração,Sim,Básico ,Não sei como ocorre ,Não sei dizer ,Não sei dizer ,Não sei dizer,Não sei dizer
+118,Entre 25 e 34 anos,Pós-graduação completa,Muito seguras,Confio totalmente,Parcialmente,Imutabilidade dos votos,Sim,Não sei nada a respeito,"Já ouvi falar, mas não sei explicar",Sim,Sim,Sim,Sim
+119,Entre 25 e 34 anos,Pós-graduação completa,Muito seguras,Confio totalmente,Sim,Transparência na apuração,Não ,Não sei nada a respeito,Não sei como ocorre ,Não ,Não ,Não,Não 
